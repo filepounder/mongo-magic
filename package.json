@@ -39,7 +39,7 @@
     "deepcopy": "2.0.0",
     "deepmerge": "3.2.0",
     "moment": "2.24.0",
-    "mongodb": "3.5.9",
+    "mongodb": "7.9.0",
     "odata-parser": "1.4.1",
     "underscore.string": "3.3.5"
   },
